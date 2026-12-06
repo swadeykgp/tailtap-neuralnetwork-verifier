@@ -1,6 +1,0 @@
-Method,Completed,Completion (%),Certified fraction,Median lower bound,Median time / property (s),Total recorded time (s),Peak compute memory (MB),OOM,Errors
-Full IBP,100,100.0,0.0,-558.7172241210938,0.08370745249999345,8.999456786998959,,0,0
-Full CROWN-IBP,100,100.0,0.27,-0.7229392826557159,0.14549211800022016,15.437144874996646,,0,0
-Full CROWN,0,0.0,,,,,,0,100
-Full alpha-CROWN,0,0.0,,,,,,0,100
-Tail-Tap,100,100.0,0.26,-0.9069175124168396,0.10282598630008119,10.827561528998556,,0,0

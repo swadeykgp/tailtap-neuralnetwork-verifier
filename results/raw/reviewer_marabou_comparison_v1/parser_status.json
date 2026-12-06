@@ -1,5 +1,0 @@
-{
-  "parse_ok": false,
-  "error": "NotImplementedError('Operation Slice not implemented')",
-  "onnx_path": "/content/drive/MyDrive/CD_Verify/reviewer_marabou_comparison_v1/V05_SYSU_128_flat.onnx"
-}
