@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.pth
+*.pth.tar
+*.pt
+*.onnx
+*.zip
+/data/
+/datasets/
+/outputs/
+/runs/
+
+# These exact archived artifacts are intentional; review license before publishing.
+!/models/variant_runs/*_IBPbest.pth.tar
+!/results/raw/**/*.onnx

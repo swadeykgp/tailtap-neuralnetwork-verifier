@@ -1,0 +1,7 @@
+method,completed,certified_properties,total_properties,total_time_s,peak_compute_memory_mb,status
+Full IBP,True,0,100,2.81,47.44,completed
+Full CROWN-IBP,True,27,100,6.37,148.26,completed
+Tail-Tap,True,26,100,4.25,101.81,completed
+Full CROWN,False,,100,,,internal assertion
+alpha-CROWN,False,,100,,,internal assertion
+Marabou,False,,100,,,exact-model ONNX/runtime attempt did not complete

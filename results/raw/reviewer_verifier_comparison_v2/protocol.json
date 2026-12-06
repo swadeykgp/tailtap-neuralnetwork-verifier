@@ -1,0 +1,15 @@
+{
+  "checkpoint": "/content/drive/MyDrive/CD_Verify/models/variant_runs/V05_base16_tau3.0_lam0.002_IBPbest.pth.tar",
+  "checkpoint_sha256": "bddf405212e44cbc2f834a8399f19a3dc6e23129e97bef440fbca9ad4b8aada9",
+  "model": "CertTinyCDNet_RGB(base=16)",
+  "parameters": 164929,
+  "epsilon": 0.02,
+  "crop_size": 128,
+  "split_seed": 42,
+  "property_seed": 20261028,
+  "n_properties": 100,
+  "alpha_iterations": 20,
+  "alpha_lr": 0.1,
+  "torch": "2.6.0+cu124",
+  "gpu": "CPU"
+}

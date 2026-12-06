@@ -1,0 +1,13 @@
+# Dependency names observed in the recovered code. Versions are not verified.
+# Install a PyTorch build compatible with your platform/CUDA first.
+torch
+torchvision
+numpy
+pandas
+opencv-python-headless
+matplotlib
+tqdm
+scipy
+scikit-image
+# Main verifier: pip install git+https://github.com/Verified-Intelligence/auto_LiRPA.git
+# Optional Marabou compatibility experiments: maraboupy, onnx, onnxruntime
