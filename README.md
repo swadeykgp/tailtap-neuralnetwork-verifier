@@ -116,10 +116,15 @@ Swarnava Dey, Pallab Dasgupta, and Partha P. Chakrabarti, “Tail-Tap Verificati
 
 ```bibtex
 @article{dey2026tailtap,
-  author = {Dey, Swarnava and Dasgupta, Pallab and Chakrabarti, Partha P.},
-  title = {Tail-Tap Verification and Architecture-Verifier Co-Design for Certifiable Change Detection},
-  journal = {IEEE Access},
-  year = {2026}
+  author={Dey, Swarnava and Dasgupta, Pallab and Chakrabarti, Partha P.},
+  journal={IEEE Access}, 
+  title={Tail-Tap Verification and Architecture-Verifier Co-Design for Certifiable Change Detection}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-1},
+  keywords={Modeling;Architecture;Certification;Computer architecture;Tail;Signal detection;Pixel;Cleaning;Training;Uncertainty;Certified robustness;change detection;formal verification;remote sensing},
+  doi={10.1109/ACCESS.2026.3759332}
 }
 ```
 
