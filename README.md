@@ -81,9 +81,3 @@ If you use this work, please cite:
   doi={10.1109/ACCESS.2026.3759332}
 }
 ```
-
-The DOI, volume and article/page details should be added from the final IEEE Xplore record once confirmed.
-
-## License
-
-Code release license is pending author/institutional approval. No open-source license has been assumed. Third-party code, datasets and dependencies retain their respective terms.
